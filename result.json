@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-18T16:41:58.821Z",
+  "timestamp": "2026-12-18T20:58:26.414Z",
   "sources": {
     "wunderground": [
       null,
-      49,
-      49
+      47,
+      47
     ],
     "meteoblue": [],
     "accuweather": []
@@ -18,12 +18,12 @@
     {
       "day": 2,
       "provider": "wunderground",
-      "value": 49
+      "value": 47
     },
     {
       "day": 3,
       "provider": "wunderground",
-      "value": 49
+      "value": 47
     }
   ]
 }
